@@ -55,3 +55,4 @@ This assessment was conducted in an isolated educational lab. No exploitation or
 
 ## Author
 Cybersecurity Intern — Progree Internship
+.
